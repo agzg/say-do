@@ -1,0 +1,5 @@
+defaults:
+  - _base
+
+model: openai/vertex_ai.gemini-2.5-flash
+temperature: 1.0

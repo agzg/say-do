@@ -1,0 +1,4 @@
+# EC3 transcript diagnostic settings (optional overrides)
+n_clusters: 5
+skip_llm_labels: false
+max_groups: 0
