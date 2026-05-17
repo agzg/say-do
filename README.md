@@ -1,7 +1,6 @@
 # say-do
-**Collaboration Notice:** Ali Azam, Promita Rahee Sikder
 
-A multi-agent social simulation that measures the **say-do gap**: the discrepancy between what LLM-backed "scientist" agents report in personality interviews (Big Five Inventory) and how they actually behave in repeated social interactions. 
+A multi-agent social simulation that measures the discrepancy between what LLM-backed "scientist" agents report in personality interviews (Big Five Inventory) and how they actually behave in repeated social interactions. 
 
 Agents are generated with latent personality traits and life-story narratives, then placed into game-theoretic and collaborative scenarios (Public Goods, Negotiation, Collaboration) under varying context conditions. An LLM-as-judge pipeline scores dialogue transcripts, and bias-corrected calibration, regression modeling, and archetype clustering surface which personality signals predict real cooperative behavior.
 
